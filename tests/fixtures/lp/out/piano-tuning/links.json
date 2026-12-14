@@ -1,0 +1,11 @@
+{
+  "outgoing": [
+    {"anchor": "pitch raise", "target": "/blog/what-is-a-pitch-raise/", "sentence": "If your piano is far below pitch, it needs a pitch raise first, and that is 60 pounds extra."},
+    {"anchor": "contact page", "target": "/contact/", "sentence": "Call or use the contact page"}
+  ],
+  "incoming": [
+    {"source_page": "/about/", "anchor": "piano tuning", "target": "/piano-tuning/",
+     "sentence": "Our most requested job is piano tuning, and we do it in every kind of room.",
+     "new_sentence": "Our most requested job is <a href=\"/piano-tuning/\">piano tuning</a>, and we do it in every kind of room."}
+  ]
+}

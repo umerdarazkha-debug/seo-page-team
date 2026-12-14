@@ -1,0 +1,69 @@
+{
+  "input": {"mode": "keyword", "value": "piano tuning"},
+  "tools_used": ["WebSearch", "WebFetch", "Bash (links.py pages)", "Read"],
+  "limits": [
+    "No search volume, difficulty or traffic data: gsc_file is null and no keyword tool was available. All impressions are null.",
+    "No People Also Ask box or AI answer engine could be queried. Questions are drawn from page headings and result titles I saw, or inferred from the topic. None is confirmed as a PAA question.",
+    "Only 4 competitor pages were read in full (pianotuner.org.uk, Rimmers Music blog, Steinway UK, Ben Wheeler Pianos). The Bechstein UK tuning page returned 404. Other results were seen as titles and search summaries only, so entity counts are out of 4 pages read, not out of 10.",
+    "The pianotuner.org.uk cost page returned mostly navigation and association text, with no usable price content. Price ranges quoted by search summaries (about 70 to 120 pounds for a standard tuning) come from third-party snippets I did not verify on the pages. Do not use them on the page. Use only prices from the facts file.",
+    "Competitor mix is skewed to large brands, retailers and a trade association. Few small one-person local tuner pages were read, so local-service patterns (area lists, booking steps) are under-sampled.",
+    "Cannibalisation risk: no page is dedicated to piano tuning, but three existing pages already target it. The home page title and intro say piano tuning, /pricing/ holds the tuning price list and what it includes, and /faq/ answers cost, duration and frequency of a tuning. /blog/what-is-a-pitch-raise/ covers pitch raise. The new page should link to these rather than duplicate their answers, and the home page should stay the broad brand page.",
+    "The existing site has no content on tuning process steps, what a tuner does during a visit, or preparing for a visit. Any such claims about the business need facts from the facts file."
+  ],
+  "primary_query": "piano tuning",
+  "queries": [
+    {"query": "piano tuning", "source": "serp", "intent": "service", "impressions": null},
+    {"query": "piano tuning UK", "source": "serp", "intent": "service", "impressions": null},
+    {"query": "piano tuning near me", "source": "serp", "intent": "local", "impressions": null},
+    {"query": "piano tuner near me", "source": "inferred", "intent": "local", "impressions": null},
+    {"query": "how much does piano tuning cost", "source": "serp", "intent": "price", "impressions": null},
+    {"query": "how much does it cost to tune a piano UK", "source": "serp", "intent": "price", "impressions": null},
+    {"query": "how often should a piano be tuned", "source": "serp", "intent": "frequency", "impressions": null},
+    {"query": "how often should you tune a piano UK", "source": "serp", "intent": "frequency", "impressions": null},
+    {"query": "how long does piano tuning take", "source": "serp", "intent": "duration", "impressions": null},
+    {"query": "what is a pitch raise on a piano", "source": "serp", "intent": "explainer", "impressions": null},
+    {"query": "does a piano need tuning after it has been moved", "source": "serp", "intent": "situational", "impressions": null},
+    {"query": "piano tuning after moving house", "source": "inferred", "intent": "situational", "impressions": null},
+    {"query": "how to find a qualified piano tuner", "source": "inferred", "intent": "trust", "impressions": null},
+    {"query": "piano tuner PTA registered", "source": "inferred", "intent": "trust", "impressions": null},
+    {"query": "can you tune a piano yourself", "source": "inferred", "intent": "explainer", "impressions": null},
+    {"query": "do digital pianos need tuning", "source": "inferred", "intent": "explainer", "impressions": null},
+    {"query": "grand piano tuning cost", "source": "inferred", "intent": "price", "impressions": null},
+    {"query": "piano out of tune what to do", "source": "inferred", "intent": "problem", "impressions": null},
+    {"query": "piano tuning humidity", "source": "serp", "intent": "explainer", "impressions": null}
+  ],
+  "questions": [
+    "How much does piano tuning cost?",
+    "How often should a piano be tuned?",
+    "How long does a piano tuning take?",
+    "What is a pitch raise and do I need one?",
+    "Does a piano need tuning after it has been moved?",
+    "How do I find a qualified piano tuner?",
+    "Can I tune my piano myself?",
+    "Do digital pianos need tuning?",
+    "Why does a piano go out of tune?",
+    "Does a new piano need tuning more often?"
+  ],
+  "entities": [
+    {"name": "Pianoforte Tuners' Association (PTA)", "why": "named in 3 of the 4 competitor pages I read in full (pianotuner.org.uk, Rimmers, Ben Wheeler)", "source": "serp"},
+    {"name": "twice a year (tuning frequency)", "why": "stated in 2 of the 4 pages I read in full (Rimmers, Ben Wheeler); also in search summaries of several others", "source": "serp"},
+    {"name": "humidity and temperature", "why": "named as the cause of pitch drift in 2 of the 4 pages read in full (Rimmers, Ben Wheeler)", "source": "serp"},
+    {"name": "pitch raise", "why": "a section on 1 of the 4 pages read in full (Steinway UK) and the topic of two other results seen in search (Miller's Music, a PTG bulletin)", "source": "serp"},
+    {"name": "A-440 (concert pitch)", "why": "named on the Steinway UK page, the only one of the 4 read that explains the pitch standard", "source": "serp"},
+    {"name": "voicing and regulation", "why": "named in 2 of the 4 pages read in full (Steinway UK, Ben Wheeler); treated as separate from tuning", "source": "serp"},
+    {"name": "qualified tuner", "why": "Rimmers and the PTA page both stress it, 2 of 4 read; DIY tuning risk is raised in 1 (Rimmers)", "source": "serp"},
+    {"name": "spring and autumn tuning", "why": "advised on 1 of 4 pages read in full (Rimmers), a common seasonal schedule", "source": "serp"},
+    {"name": "new piano first-year tunings", "why": "extra tunings in the first year appear in search summaries from Rimmers and manufacturer FAQs; not verified on a full page beyond Rimmers", "source": "serp"},
+    {"name": "digital and hybrid pianos", "why": "covered in 1 of 4 pages read (Rimmers): digital needs no tuning. Relevant because the site works on acoustic pianos only", "source": "serp"},
+    {"name": "soundboard, strings, action, frame", "why": "parts named in the Rimmers guide (1 of 4); also Steinway names treble wire and copper-wound bass strings", "source": "serp"},
+    {"name": "upright and grand pianos", "why": "tuning offered for both on Steinway UK and Ben Wheeler pages (2 of 4)", "source": "serp"},
+    {"name": "piano moved or relocated", "why": "a Gumtree guide and the PTA site help section both address moving; the situation is a distinct search", "source": "serp"}
+  ],
+  "competitors": [
+    {"url": "https://steinway.co.uk/services/piano-tuning/", "covers": ["tuning any make, grand and upright", "pitch raises to A-440", "minor technical repairs", "cleaning and pests", "charges by distance", "string breakages", "regulation and voicing"]},
+    {"url": "https://www.rimmersmusic.co.uk/blogs/blog/the-ultimate-expert-guide-to-a-beautiful-resonant-exquisite-sound", "covers": ["why tuning matters", "how often by piano type", "spring and autumn schedule", "UK climate and humidity", "DIY tuning risks", "digital and hybrid pianos"]},
+    {"url": "https://www.benwheelerpianos.co.uk/tuning", "covers": ["appointment booking", "twice a year for home pianos", "temperature and humidity drift", "minor regulation and voicing on a visit", "tuner experience and training"]},
+    {"url": "https://pianotuner.org.uk/how-much-does-it-cost-to-tune-a-piano/", "covers": ["find a PTA tuner", "fees and what drives them (time, travel, tools, overheads)", "DBS checks"]}
+  ],
+  "existing_page": null
+}

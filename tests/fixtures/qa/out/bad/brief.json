@@ -1,0 +1,28 @@
+{
+  "slug": "bad",
+  "url_path": "/piano-tuning/",
+  "page_type": "Service",
+  "primary_query": "piano tuning",
+  "title": "Pianos",
+  "meta_description": "Piano stuff in Marlow Fen.",
+  "h1": "Piano Tuning in Marlow Fen",
+  "intro_requirement": "One line saying what the business is and what this page offers.",
+  "sections": [
+    {"heading": "How long does a piano tuning take?", "level": 2, "target_query": "how long piano tuning takes",
+     "answer_requirement": "State the usual time.", "entities": [], "facts_needed": ["tuning time"]},
+    {"heading": "Do you tune pianos near Marlow Fen?", "level": 2, "target_query": "piano tuning marlow fen",
+     "answer_requirement": "Say yes and the distance.", "entities": ["Marlow Fen"], "facts_needed": ["area served"]},
+    {"heading": "Our prices", "level": 2, "target_query": "piano tuning cost",
+     "answer_requirement": "State the standard price.", "entities": [], "facts_needed": ["standard tuning price"]},
+    {"heading": "How do I book a piano tuning?", "level": 2, "target_query": "book piano tuning",
+     "answer_requirement": "Say how to book.", "entities": [], "facts_needed": ["phone"]}
+  ],
+  "faq": [{"question": "Do you tune digital pianos?", "target_query": "tune digital piano"}],
+  "entities": [
+    {"name": "pitch raise", "placement": "heading"},
+    {"name": "Marlow Fen", "placement": "body"}
+  ],
+  "schema_types": ["Service", "FAQPage", "BreadcrumbList"],
+  "cta": "Book a tuning",
+  "buyer_check": ["Price on page"]
+}

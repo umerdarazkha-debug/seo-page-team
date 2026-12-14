@@ -1,0 +1,25 @@
+{
+  "slug": "piano-tuning",
+  "url_path": "/piano-tuning/",
+  "page_type": "Service",
+  "primary_query": "piano tuning",
+  "title": "Piano Tuning in Marlow Fen | Cadencewell Piano Care",
+  "meta_description": "Piano tuning in Marlow Fen from Cadencewell Piano Care. 85 pounds for a standard tuning of about 90 minutes. We come to your home, school or venue.",
+  "h1": "Piano Tuning in Marlow Fen",
+  "intro_requirement": "One line saying what Cadencewell is and what this page offers.",
+  "sections": [
+    {
+      "heading": "How much does piano tuning cost?",
+      "level": 2,
+      "target_query": "piano tuning cost",
+      "answer_requirement": "State the standard tuning price and how long it takes in the first sentence.",
+      "entities": ["pitch raise"],
+      "facts_needed": ["standard tuning price", "duration"]
+    }
+  ],
+  "faq": [{"question": "Do you tune digital pianos?", "target_query": "tune digital piano"}],
+  "entities": [{"name": "pitch raise", "placement": "body"}],
+  "schema_types": ["Service", "FAQPage", "BreadcrumbList"],
+  "cta": "Book a tuning",
+  "buyer_check": ["Price on page", "Area served stated", "How to book"]
+}

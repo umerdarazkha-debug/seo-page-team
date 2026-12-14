@@ -1,0 +1,31 @@
+{
+  "slug": "good",
+  "url_path": "/piano-tuning/",
+  "page_type": "Service",
+  "primary_query": "piano tuning",
+  "title": "Piano Tuning in Marlow Fen | Cadencewell Piano Care",
+  "meta_description": "Book piano tuning in Marlow Fen. A standard tuning costs £85 and takes about 90 minutes. We travel up to 25 miles from Marlow Fen.",
+  "h1": "Piano Tuning in Marlow Fen",
+  "intro_requirement": "One line saying what the business is and what this page offers.",
+  "sections": [
+    {"heading": "How much does piano tuning cost?", "level": 2, "target_query": "piano tuning cost",
+     "answer_requirement": "State the standard price and what it includes.", "entities": ["pitch raise"], "facts_needed": ["standard tuning price"]},
+    {"heading": "How long does a piano tuning take?", "level": 2, "target_query": "how long piano tuning takes",
+     "answer_requirement": "State the usual time.", "entities": [], "facts_needed": ["tuning time"]},
+    {"heading": "Do you tune pianos near Marlow Fen?", "level": 2, "target_query": "piano tuning marlow fen",
+     "answer_requirement": "Say yes and the distance.", "entities": ["Marlow Fen"], "facts_needed": ["area served"]},
+    {"heading": "How do I book a piano tuning?", "level": 2, "target_query": "book piano tuning",
+     "answer_requirement": "Say how to book and when.", "entities": [], "facts_needed": ["phone", "hours"]}
+  ],
+  "faq": [
+    {"question": "Do you tune digital pianos?", "target_query": "tune digital piano"},
+    {"question": "How often should I tune my piano?", "target_query": "how often tune piano"}
+  ],
+  "entities": [
+    {"name": "pitch raise", "placement": "body"},
+    {"name": "Marlow Fen", "placement": "heading"}
+  ],
+  "schema_types": ["Service", "FAQPage", "BreadcrumbList"],
+  "cta": "Book a tuning",
+  "buyer_check": ["Price on page", "Area served stated", "How to book"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "seo-page-team",
+  "description": "seo-page-team: subagents that build one SEO page end to end, with a QA gate and a brand facts lock.",
+  "owner": { "name": "seo-page-team contributors" },
+  "plugins": [
+    {
+      "name": "seo-page-team",
+      "source": "./",
+      "description": "Researcher, strategist, writer, schema, linker and QA subagents for one page at a time.",
+      "category": "marketing",
+      "tags": ["seo", "aeo", "schema", "internal-linking"]
+    }
+  ]
+}

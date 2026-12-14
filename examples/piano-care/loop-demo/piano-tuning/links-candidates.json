@@ -1,0 +1,208 @@
+{
+  "page": "/piano-tuning/",
+  "outgoing": [
+    {
+      "target": "/blog/how-humidity-affects-your-piano/",
+      "target_title": "How humidity affects your piano | Cadencewell Piano Care",
+      "anchor": "humidity affects your piano",
+      "sentence": "The blog post on how humidity affects your piano explains more.",
+      "score": 5,
+      "reason": "Sentence mentions \"humidity affects your piano\", the full H1 of this page."
+    },
+    {
+      "target": "/about/",
+      "target_title": "About Tamsin Rowe and Cadencewell | Cadencewell Piano Care",
+      "anchor": "Cadencewell Piano Care",
+      "sentence": "Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen.",
+      "score": 4,
+      "reason": "Sentence mentions \"Cadencewell Piano Care\", the full H1 of this page."
+    },
+    {
+      "target": "/",
+      "target_title": "Piano tuning, repair and restoration in Marlow Fen | Cadencewell Piano Care",
+      "anchor": "Cadencewell Piano Care",
+      "sentence": "Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen.",
+      "score": 3,
+      "reason": "Sentence names the site, \"Cadencewell Piano Care\"."
+    },
+    {
+      "target": "/areas-we-cover/",
+      "target_title": "Areas we cover | Cadencewell Piano Care",
+      "anchor": "areas we cover",
+      "sentence": "The areas we cover page shows the same service area.",
+      "score": 3,
+      "reason": "Sentence mentions \"areas we cover\", a topic phrase from this page's H1, title or URL."
+    },
+    {
+      "target": "/blog/what-is-a-pitch-raise/",
+      "target_title": "What is a pitch raise? | Cadencewell Piano Care",
+      "anchor": "Pitch raise",
+      "sentence": "Pitch raise plus tuning",
+      "score": 3,
+      "reason": "Sentence mentions \"Pitch raise\", the full H1 of this page."
+    },
+    {
+      "target": "/contact/",
+      "target_title": "Contact and booking | Cadencewell Piano Care",
+      "anchor": "Cadencewell Piano Care",
+      "sentence": "Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen.",
+      "score": 3,
+      "reason": "Sentence mentions \"Cadencewell Piano Care\", a topic phrase from this page's H1, title or URL."
+    },
+    {
+      "target": "/humidity-control/",
+      "target_title": "Humidity control systems for pianos | Cadencewell Piano Care",
+      "anchor": "humidity control",
+      "sentence": "Cadencewell also fits a humidity control system for £240 plus parts, described on the humidity control page.",
+      "score": 2,
+      "reason": "Sentence mentions \"humidity control\", a topic phrase from this page's H1, title or URL."
+    },
+    {
+      "target": "/piano-repair/",
+      "target_title": "Piano repair | Cadencewell Piano Care",
+      "anchor": "Marlow Fen",
+      "sentence": "Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen.",
+      "score": 2,
+      "reason": "Sentence mentions \"Marlow Fen\", a topic phrase from this page's H1, title or URL."
+    },
+    {
+      "target": "/piano-restoration/",
+      "target_title": "Piano restoration | Cadencewell Piano Care",
+      "anchor": "Marlow Fen",
+      "sentence": "Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen.",
+      "score": 2,
+      "reason": "Sentence mentions \"Marlow Fen\", a topic phrase from this page's H1, title or URL."
+    },
+    {
+      "target": "/pricing/",
+      "target_title": "Prices | Cadencewell Piano Care",
+      "anchor": "Piano Care",
+      "sentence": "Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen.",
+      "score": 2,
+      "reason": "Sentence mentions \"Piano Care\", a topic phrase from this page's H1, title or URL."
+    }
+  ],
+  "incoming": [
+    {
+      "source_page": "/",
+      "source_title": "Piano tuning, repair and restoration in Marlow Fen | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "A piano tuning fixes that in about 90 minutes.",
+      "new_sentence": "A <a href=\"/piano-tuning/\">piano tuning</a> fixes that in about 90 minutes.",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/areas-we-cover/",
+      "source_title": "Areas we cover | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "A standard tuning is £85, a grand piano tuning is £105, and a pitch raise plus tuning is £130.",
+      "new_sentence": "A standard tuning is £85, a grand <a href=\"/piano-tuning/\">piano tuning</a> is £105, and a pitch raise plus tuning is £130.",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/blog/buying-a-second-hand-piano/",
+      "source_title": "Buying a second-hand piano | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "A standard tuning costs £85 and a grand piano tuning costs £105.",
+      "new_sentence": "A standard tuning costs £85 and a grand <a href=\"/piano-tuning/\">piano tuning</a> costs £105.",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/blog/how-humidity-affects-your-piano/",
+      "source_title": "How humidity affects your piano | Cadencewell Piano Care",
+      "anchor": "Twice a year",
+      "sentence": "Twice a year is the rhythm we recommend for a home piano.",
+      "new_sentence": "<a href=\"/piano-tuning/\">Twice a year</a> is the rhythm we recommend for a home piano.",
+      "score": 3,
+      "reason": "Sentence mentions \"Twice a year\", the entity of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/blog/what-is-a-pitch-raise/",
+      "source_title": "What is a pitch raise? | Cadencewell Piano Care",
+      "anchor": "twice a year",
+      "sentence": "Tuning twice a year is the rhythm we recommend for a home piano, and that rhythm helps you avoid a pitch raise in the first place.",
+      "new_sentence": "Tuning <a href=\"/piano-tuning/\">twice a year</a> is the rhythm we recommend for a home piano, and that rhythm helps you avoid a pitch raise in the first place.",
+      "score": 3,
+      "reason": "Sentence mentions \"twice a year\", the entity of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/faq/",
+      "source_title": "Frequently asked questions | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "A grand piano tuning costs £105.",
+      "new_sentence": "A grand <a href=\"/piano-tuning/\">piano tuning</a> costs £105.",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/humidity-control/",
+      "source_title": "Humidity control systems for pianos | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "A piano tuning twice a year is the rhythm we recommend for a home piano, and a system helps each tuning hold for longer.",
+      "new_sentence": "A <a href=\"/piano-tuning/\">piano tuning</a> twice a year is the rhythm we recommend for a home piano, and a system helps each tuning hold for longer.",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/piano-repair/",
+      "source_title": "Piano repair | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "Many repairs end with a piano tuning, because moving hammers and strings shifts the pitch.",
+      "new_sentence": "Many repairs end with a <a href=\"/piano-tuning/\">piano tuning</a>, because moving hammers and strings shifts the pitch.",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/piano-restoration/",
+      "source_title": "Piano restoration | Cadencewell Piano Care",
+      "anchor": "twice a year",
+      "sentence": "Once settled, twice a year is the rhythm we recommend for a home piano.",
+      "new_sentence": "Once settled, <a href=\"/piano-tuning/\">twice a year</a> is the rhythm we recommend for a home piano.",
+      "score": 3,
+      "reason": "Sentence mentions \"twice a year\", the entity of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/pricing/",
+      "source_title": "Prices | Cadencewell Piano Care",
+      "anchor": "piano tuning",
+      "sentence": "Grand piano tuning",
+      "new_sentence": "Grand <a href=\"/piano-tuning/\">piano tuning</a>",
+      "score": 3,
+      "reason": "Sentence mentions \"piano tuning\", the primary query of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/about/",
+      "source_title": "About Tamsin Rowe and Cadencewell | Cadencewell Piano Care",
+      "anchor": "Marlow Fen",
+      "sentence": "She began with a toolkit, a small van and a list of neighbours in Marlow Fen who owned pianos nobody had looked at for years.",
+      "new_sentence": "She began with a toolkit, a small van and a list of neighbours in <a href=\"/piano-tuning/\">Marlow Fen</a> who owned pianos nobody had looked at for years.",
+      "score": 2,
+      "reason": "Sentence mentions \"Marlow Fen\", the entity of the new page.",
+      "already_links": false
+    },
+    {
+      "source_page": "/contact/",
+      "source_title": "Contact and booking | Cadencewell Piano Care",
+      "anchor": "pitch raise",
+      "sentence": "A standard tuning takes about 90 minutes, and a pitch raise adds about 45 minutes, so allow the time at home.",
+      "new_sentence": "A standard tuning takes about 90 minutes, and a <a href=\"/piano-tuning/\">pitch raise</a> adds about 45 minutes, so allow the time at home.",
+      "score": 2,
+      "reason": "Sentence mentions \"pitch raise\", the entity of the new page.",
+      "already_links": false
+    }
+  ],
+  "already_linking": []
+}

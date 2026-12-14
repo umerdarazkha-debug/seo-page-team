@@ -1,0 +1,14 @@
+{
+  "outgoing": [
+    {"anchor": "pitch raise", "target": "/blog/what-is-a-pitch-raise/", "sentence": "A pitch raise comes first."},
+    {"anchor": "old guide", "target": "/missing-guide/", "sentence": "See the old guide."}
+  ],
+  "incoming": [
+    {"source_page": "/pricing/", "anchor": "piano tuning", "target": "/piano-tuning/",
+     "sentence": "This sentence is not on the pricing page.", "new_sentence": "x"},
+    {"source_page": "/nope/", "anchor": "piano tuning", "target": "/piano-tuning/",
+     "sentence": "Nothing here.", "new_sentence": "x"},
+    {"source_page": "/pricing/", "anchor": "piano tuning", "target": "/somewhere-else/",
+     "sentence": "A standard visit includes a full piano tuning.", "new_sentence": "x"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "site_name": "Cadencewell Piano Care",
+  "domain": "https://www.example.com",
+  "facts_file": "brand-facts.md",
+  "voice_notes": "Plain, warm, second person. Short sentences. UK spelling. Say what we do and what it costs. No hype.",
+  "pages_dir": "site",
+  "gsc_file": null,
+  "banned_phrases": ["game-changer", "delve", "seamless", "elevate", "unlock", "look no further", "world-class", "best-in-class", "cutting-edge", "in today's"],
+  "output_dir": "out",
+  "checkpoint_after_brief": false,
+  "max_qa_rounds": 3,
+  "page_type": "Service"
+}

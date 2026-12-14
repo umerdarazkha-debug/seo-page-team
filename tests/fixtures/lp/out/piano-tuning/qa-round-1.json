@@ -1,0 +1,11 @@
+{
+  "pass": false,
+  "round": 1,
+  "summary": {"fail": 2, "warn": 1, "pass": 1},
+  "checks": [
+    {"id": "title_length", "status": "pass", "owner": "writer", "where": "title", "detail": "Title is 52 characters.", "fix": ""},
+    {"id": "answer_first", "status": "fail", "owner": "writer", "where": "h2: How much does piano tuning cost?", "detail": "First paragraph starts with a filler opener: 'When it comes to'", "fix": "Open with the direct answer."},
+    {"id": "schema_visible", "status": "fail", "owner": "schema", "where": "FAQPage", "detail": "Answer text not found in visible text.", "fix": "Match the visible answer."},
+    {"id": "internal_links", "status": "warn", "owner": "linker", "where": "body", "detail": "Only 2 internal links.", "fix": "Add one more if natural."}
+  ]
+}

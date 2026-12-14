@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Piano Tuning in Marlow Fen",
+      "offers": {"@type": "Offer", "price": "120"}
+    },
+    {
+      "@type": "LocalBusiness",
+      "name": "Cadencewell Piano Care",
+      "telephone": "01999 555 0199"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Do you tune digital pianos?",
+         "acceptedAnswer": {"@type": "Answer", "text": "No. Digital pianos never need tuning."}},
+        {"@type": "Question", "name": "Do you tune uprights?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes."}}
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "name": "Home", "item": "https://www.example.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Piano tuning"}
+      ]
+    }
+  ]
+}

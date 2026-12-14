@@ -1,0 +1,73 @@
+{
+  "outgoing": [
+    {
+      "anchor": "pricing page",
+      "target": "/pricing/",
+      "sentence": "The pricing page has the full Cadencewell price list."
+    },
+    {
+      "anchor": "what a pitch raise is",
+      "target": "/blog/what-is-a-pitch-raise/",
+      "sentence": "The blog post on what a pitch raise is explains the process in full."
+    },
+    {
+      "anchor": "how humidity affects your piano",
+      "target": "/blog/how-humidity-affects-your-piano/",
+      "sentence": "The blog post on how humidity affects your piano explains more."
+    },
+    {
+      "anchor": "humidity control page",
+      "target": "/humidity-control/",
+      "sentence": "Cadencewell also fits a humidity control system for £240 plus parts, described on the humidity control page."
+    },
+    {
+      "anchor": "areas we cover",
+      "target": "/areas-we-cover/",
+      "sentence": "The areas we cover page shows the same service area."
+    }
+  ],
+  "incoming": [
+    {
+      "source_page": "/",
+      "anchor": "piano tuning",
+      "target": "/piano-tuning/",
+      "sentence": "A piano tuning fixes that in about 90 minutes.",
+      "new_sentence": "A <a href=\"/piano-tuning/\">piano tuning</a> fixes that in about 90 minutes."
+    },
+    {
+      "source_page": "/blog/buying-a-second-hand-piano/",
+      "anchor": "piano tuning",
+      "target": "/piano-tuning/",
+      "sentence": "A standard tuning costs £85 and a grand piano tuning costs £105.",
+      "new_sentence": "A standard tuning costs £85 and a grand <a href=\"/piano-tuning/\">piano tuning</a> costs £105."
+    },
+    {
+      "source_page": "/blog/how-humidity-affects-your-piano/",
+      "anchor": "Twice a year",
+      "target": "/piano-tuning/",
+      "sentence": "Twice a year is the rhythm we recommend for a home piano.",
+      "new_sentence": "<a href=\"/piano-tuning/\">Twice a year</a> is the rhythm we recommend for a home piano."
+    },
+    {
+      "source_page": "/blog/what-is-a-pitch-raise/",
+      "anchor": "twice a year",
+      "target": "/piano-tuning/",
+      "sentence": "Tuning twice a year is the rhythm we recommend for a home piano, and that rhythm helps you avoid a pitch raise in the first place.",
+      "new_sentence": "Tuning <a href=\"/piano-tuning/\">twice a year</a> is the rhythm we recommend for a home piano, and that rhythm helps you avoid a pitch raise in the first place."
+    },
+    {
+      "source_page": "/humidity-control/",
+      "anchor": "piano tuning",
+      "target": "/piano-tuning/",
+      "sentence": "A piano tuning twice a year is the rhythm we recommend for a home piano, and a system helps each tuning hold for longer.",
+      "new_sentence": "A <a href=\"/piano-tuning/\">piano tuning</a> twice a year is the rhythm we recommend for a home piano, and a system helps each tuning hold for longer."
+    },
+    {
+      "source_page": "/piano-repair/",
+      "anchor": "piano tuning",
+      "target": "/piano-tuning/",
+      "sentence": "Many repairs end with a piano tuning, because moving hammers and strings shifts the pitch.",
+      "new_sentence": "Many repairs end with a <a href=\"/piano-tuning/\">piano tuning</a>, because moving hammers and strings shifts the pitch."
+    }
+  ]
+}

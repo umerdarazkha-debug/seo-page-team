@@ -1,0 +1,13 @@
+{
+  "input": {"mode": "keyword", "value": "piano tuning"},
+  "tools_used": ["WebSearch", "WebFetch"],
+  "limits": ["No search volume data: no gsc_file and no keyword tool."],
+  "primary_query": "piano tuning",
+  "queries": [
+    {"query": "how much does piano tuning cost", "source": "people-also-ask", "intent": "price", "impressions": null}
+  ],
+  "questions": ["Do you tune digital pianos?"],
+  "entities": [{"name": "pitch raise", "why": "named in most top results", "source": "serp"}],
+  "competitors": [],
+  "existing_page": null
+}

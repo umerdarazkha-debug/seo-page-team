@@ -1,0 +1,231 @@
+{
+  "slug": "piano-tuning",
+  "url_path": "/piano-tuning/",
+  "page_type": "Service",
+  "primary_query": "piano tuning",
+  "title": "Piano Tuning in Marlow Fen | Cadencewell Piano Care",
+  "meta_description": "Piano tuning in Marlow Fen and towns within 20 miles. Standard tuning £85, about 90 minutes, with a free return visit within 14 days if a note drifts.",
+  "h1": "Piano tuning in Marlow Fen",
+  "intro_requirement": "In one line: Cadencewell Piano Care is Tamsin Rowe's piano tuning, repair and restoration business in Marlow Fen, and this page covers her piano tuning service: what a tuning includes, what it costs (standard tuning £85), how long it takes and how to book. Tamsin does every tuning herself. This page owns the tuning service intent; the home page stays the broad brand page, so do not repeat its wording.",
+  "sections": [
+    {
+      "heading": "What does a piano tuning include?",
+      "level": 2,
+      "target_query": "what does piano tuning include",
+      "answer_requirement": "First sentence: a standard piano tuning sets every string to standard concert pitch (A440). Then list the other three items from the facts file: a check of the tuning pins and a look over the action, a test of every key and pedal, and a short note on the condition of the piano and anything that needs attention. Say Tamsin does the tuning herself and does not send other tuners. Do not add items that are not in the facts file (no voicing, regulation or cleaning).",
+      "entities": [
+        "A440",
+        "concert pitch",
+        "tuning pins"
+      ],
+      "facts_needed": [
+        "what a standard tuning includes",
+        "Tamsin does all tuning herself, no other tuners sent"
+      ]
+    },
+    {
+      "heading": "How much does piano tuning cost?",
+      "level": 2,
+      "target_query": "how much does piano tuning cost",
+      "answer_requirement": "First sentence: a standard piano tuning costs £85. Then give the pitch raise plus tuning price (£130). The grand piano price is answered in the FAQ. Keep it short and link to /pricing/ for the full price list rather than repeating it; /pricing/ and /faq/ already hold these answers. Payment methods (card, bank transfer, cash) can go in one sentence. No price ranges from other tuners, no travel charges: the facts file lists none.",
+      "entities": [
+        "pitch raise"
+      ],
+      "facts_needed": [
+        "standard tuning price £85",
+        "pitch raise plus tuning price £130",
+        "payment methods"
+      ]
+    },
+    {
+      "heading": "How long does piano tuning take?",
+      "level": 2,
+      "target_query": "how long does piano tuning take",
+      "answer_requirement": "First sentence: a piano tuning takes about 90 minutes. Second sentence: a pitch raise adds about 45 minutes. No other durations.",
+      "entities": [
+        "pitch raise"
+      ],
+      "facts_needed": [
+        "tuning takes about 90 minutes",
+        "pitch raise adds about 45 minutes"
+      ]
+    },
+    {
+      "heading": "What is a pitch raise on a piano?",
+      "level": 2,
+      "target_query": "what is a pitch raise on a piano",
+      "answer_requirement": "First sentence: a pitch raise brings a piano that has dropped well below concert pitch back up to A440 before the fine tuning. Then give the price (pitch raise plus tuning £130) and the extra time (about 45 minutes). Keep this to a short summary and link to /blog/what-is-a-pitch-raise/ for the full explanation; do not duplicate that post. The facts file has no rule for when a piano needs one, so do not give a threshold: say Tamsin will tell you on the visit or point to contact.",
+      "entities": [
+        "pitch raise",
+        "A440"
+      ],
+      "facts_needed": [
+        "pitch raise plus tuning price £130",
+        "pitch raise adds about 45 minutes"
+      ]
+    },
+    {
+      "heading": "How often should a piano be tuned?",
+      "level": 2,
+      "target_query": "how often should a piano be tuned",
+      "answer_requirement": "First sentence: tune a piano in a home twice a year; say it is a recommendation, not a rule. Then explain in general terms that changes in humidity and temperature move the pitch, which is why pianos drift between tunings (this also answers 'why does a piano go out of tune'). Link to /blog/how-humidity-affects-your-piano/ and mention the humidity control system fit (£240 plus parts, /humidity-control/) in one sentence. No claims about new pianos or number of tunings in the first year: the facts file has none.",
+      "entities": [
+        "twice a year",
+        "humidity"
+      ],
+      "facts_needed": [
+        "twice a year for a home piano, a recommendation not a rule",
+        "humidity control system fit £240 plus parts"
+      ]
+    },
+    {
+      "heading": "Does a piano need tuning after moving house?",
+      "level": 2,
+      "target_query": "piano tuning after moving house",
+      "answer_requirement": "First sentence: yes, a piano usually needs tuning after moving house, because a new room brings a change in humidity and temperature and the move itself can shift the tuning. Then say to book a standard tuning (£85) once it is in place. The facts file gives no settling period, so do not state a number of days or weeks; say Tamsin can advise when you book. Do not offer piano moving: it is not a listed service.",
+      "entities": [
+        "moving house",
+        "humidity"
+      ],
+      "facts_needed": [
+        "standard tuning price £85",
+        "booking contact"
+      ]
+    },
+    {
+      "heading": "How do you find a qualified piano tuner?",
+      "level": 2,
+      "target_query": "how to find a qualified piano tuner",
+      "answer_requirement": "First sentence: give the buyer practical checks for finding a qualified piano tuner: ask who will actually come, what the tuning includes, what it costs and what happens if a note drifts. Then answer each check with Cadencewell's facts: Tamsin Rowe has run Cadencewell since 2011 and does every tuning herself, the tuning includes the four listed items, £85 standard, and a free return visit within 14 days if a note drifts. Use the phrase 'qualified piano tuner' once in the body, as the buyer's question. Name the Pianoforte Tuners' Association once, with exactly this spelling, as the UK trade body you can ask a tuner about, but never say or imply that Tamsin or Cadencewell is a member, registered, certified, accredited or 'qualified by' anyone. Do not call Tamsin 'qualified'. The word 'qualified' appears only in the heading and as the buyer's question.",
+      "entities": [
+        "Pianoforte Tuners' Association",
+        "qualified piano tuner"
+      ],
+      "facts_needed": [
+        "founded in 2011 by Tamsin Rowe",
+        "Tamsin does all tuning herself",
+        "what a standard tuning includes",
+        "free return visit within 14 days if a note drifts"
+      ]
+    },
+    {
+      "heading": "Piano tuning near Marlow Fen",
+      "level": 2,
+      "target_query": "piano tuning near me",
+      "answer_requirement": "First sentence: Cadencewell offers piano tuning in Marlow Fen and towns within 20 miles. Then name the five towns exactly: Hollin Brook, Wexley Green, Thornby Mere, Ashgrove Cross and Pelham Dene. Link to /areas-we-cover/. Do not name any other town.",
+      "entities": [
+        "Marlow Fen"
+      ],
+      "facts_needed": [
+        "service area: Marlow Fen and towns within 20 miles",
+        "the five named towns"
+      ]
+    },
+    {
+      "heading": "How to book a piano tuning",
+      "level": 2,
+      "target_query": "book a piano tuning",
+      "answer_requirement": "First sentence: book a piano tuning by phone on 01632 960 418, by email at hello@example.com or with the online form at /contact/. Then give the hours (Monday to Friday 8:30 to 17:30, Saturday 9:00 to 13:00, Sunday closed) and free cancellation up to 24 hours before. Say plainly there are no same-day appointments.",
+      "entities": [],
+      "facts_needed": [
+        "phone, email, online form",
+        "opening hours",
+        "free cancellation up to 24 hours before",
+        "no same-day appointments"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What should I do if my piano is out of tune?",
+      "target_query": "piano out of tune what to do"
+    },
+    {
+      "question": "Do digital pianos need tuning?",
+      "target_query": "do digital pianos need tuning"
+    },
+    {
+      "question": "How much does grand piano tuning cost?",
+      "target_query": "grand piano tuning cost"
+    }
+  ],
+  "faq_notes": "Answers come from the facts file only. Out of tune: book a standard tuning (£85). If the piano is far below pitch it may need a pitch raise plus tuning (£130). Digital pianos: lead with the facts-file part, that Cadencewell does not work on digital pianos (or organs or harpsichords). Do not build the answer on general claims about how digital pianos work. Grand piano: tuning a grand piano costs £105. The facts file gives no separate duration for a grand and does not say why it costs more, so do not explain or invent either. The FAQ H2 must contain the word 'questions', for example 'Piano tuning questions'. Note drift, same-day and cancellation are left out of the FAQ because the sections and /faq/ already answer them.",
+  "entities": [
+    {
+      "name": "pitch raise",
+      "placement": "heading"
+    },
+    {
+      "name": "grand piano",
+      "placement": "heading"
+    },
+    {
+      "name": "moving house",
+      "placement": "heading"
+    },
+    {
+      "name": "qualified piano tuner",
+      "placement": "heading"
+    },
+    {
+      "name": "Marlow Fen",
+      "placement": "heading"
+    },
+    {
+      "name": "A440",
+      "placement": "body"
+    },
+    {
+      "name": "concert pitch",
+      "placement": "body"
+    },
+    {
+      "name": "tuning pins",
+      "placement": "body"
+    },
+    {
+      "name": "twice a year",
+      "placement": "body"
+    },
+    {
+      "name": "humidity",
+      "placement": "body"
+    },
+    {
+      "name": "digital pianos",
+      "placement": "body"
+    },
+    {
+      "name": "Pianoforte Tuners' Association",
+      "placement": "body"
+    }
+  ],
+  "internal_links_to_use": [
+    "/pricing/",
+    "/faq/",
+    "/blog/what-is-a-pitch-raise/",
+    "/blog/how-humidity-affects-your-piano/",
+    "/humidity-control/",
+    "/areas-we-cover/",
+    "/contact/",
+    "/piano-repair/",
+    "/about/"
+  ],
+  "schema_types": [
+    "Service",
+    "BreadcrumbList",
+    "FAQPage"
+  ],
+  "cta": "Book a tuning",
+  "buyer_check": [
+    "Price on page: standard £85, grand £105, pitch raise plus tuning £130",
+    "What a tuning includes, from the facts file",
+    "How long it takes: about 90 minutes, plus about 45 for a pitch raise",
+    "Area served: Marlow Fen and the five named towns within 20 miles",
+    "Who comes: Tamsin herself, no other tuners",
+    "How to book: phone, email, /contact/ form, with opening hours",
+    "Not offered: digital pianos, organs, harpsichords, same-day appointments",
+    "Cancellation free up to 24 hours before; free return visit within 14 days if a note drifts",
+    "Next step: Book a tuning button linking to /contact/"
+  ]
+}

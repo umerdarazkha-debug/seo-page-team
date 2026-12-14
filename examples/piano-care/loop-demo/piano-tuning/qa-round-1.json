@@ -1,0 +1,235 @@
+{
+  "pass": false,
+  "round": 1,
+  "summary": {
+    "fail": 7,
+    "warn": 5,
+    "pass": 16
+  },
+  "checks": [
+    {
+      "id": "title_length",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Title is 51 characters.",
+      "fix": ""
+    },
+    {
+      "id": "meta_length",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Meta description is 150 characters.",
+      "fix": ""
+    },
+    {
+      "id": "one_h1",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Exactly one h1.",
+      "fix": ""
+    },
+    {
+      "id": "primary_query_placement",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Primary query 'piano tuning' is in the title, h1 and meta description.",
+      "fix": ""
+    },
+    {
+      "id": "brief_headings",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 9 brief headings are in the draft.",
+      "fix": ""
+    },
+    {
+      "id": "query_in_heading",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Every section heading covers its target query (9 checked).",
+      "fix": ""
+    },
+    {
+      "id": "answer_first",
+      "status": "fail",
+      "owner": "writer",
+      "where": "h2: How much does piano tuning cost?",
+      "detail": "First paragraph starts with a filler opener: 'when it comes to'",
+      "fix": "Open with the direct answer, for example the price, the time or the yes or no."
+    },
+    {
+      "id": "orphan_opener",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "No section opens with a pointing word (12 checked).",
+      "fix": ""
+    },
+    {
+      "id": "entity_coverage",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 26 planned entities are covered.",
+      "fix": ""
+    },
+    {
+      "id": "banned_phrases",
+      "status": "fail",
+      "owner": "writer",
+      "where": "visible text",
+      "detail": "Banned phrase found: 'game-changer'",
+      "fix": "Rewrite the sentence in plain words without this phrase."
+    },
+    {
+      "id": "banned_phrases",
+      "status": "fail",
+      "owner": "writer",
+      "where": "visible text",
+      "detail": "Banned phrase found: 'seamless'",
+      "fix": "Rewrite the sentence in plain words without this phrase."
+    },
+    {
+      "id": "banned_phrases",
+      "status": "fail",
+      "owner": "writer",
+      "where": "visible text",
+      "detail": "Banned phrase found: 'look no further'",
+      "fix": "Rewrite the sentence in plain words without this phrase."
+    },
+    {
+      "id": "banned_phrases",
+      "status": "fail",
+      "owner": "writer",
+      "where": "visible text",
+      "detail": "An em dash is in the text.",
+      "fix": "Rewrite with a comma, a colon or two sentences."
+    },
+    {
+      "id": "facts_lock",
+      "status": "fail",
+      "owner": "writer",
+      "where": "visible text",
+      "detail": "Claim '\u00a399' is not in the facts file. Context: \"but most people pay \u00a399 and we can usually\"",
+      "fix": "Remove the claim, or use the exact figure from the facts file. If the page needs it, add it to to-check.json."
+    },
+    {
+      "id": "facts_lock",
+      "status": "fail",
+      "owner": "writer",
+      "where": "meta description",
+      "detail": "Claim '60 minutes' is not in the facts file. Context: \"Standard tuning \u00a385, about 60 minutes, with a free\"",
+      "fix": "Remove the claim, or use the exact figure from the facts file. If the page needs it, add it to to-check.json."
+    },
+    {
+      "id": "img_alt",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 0 images have alt text.",
+      "fix": ""
+    },
+    {
+      "id": "schema_parses",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "schema.json parses, 23 nodes found.",
+      "fix": ""
+    },
+    {
+      "id": "schema_required",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "Required properties are present on all 23 nodes.",
+      "fix": ""
+    },
+    {
+      "id": "schema_matches_visible",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "All 20 schema values a reader could see are on the page.",
+      "fix": ""
+    },
+    {
+      "id": "faq_matches",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "FAQPage matches the page (3 questions).",
+      "fix": ""
+    },
+    {
+      "id": "internal_links",
+      "status": "pass",
+      "owner": "linker",
+      "where": "page",
+      "detail": "9 internal links and 5 planned outgoing links resolve.",
+      "fix": ""
+    },
+    {
+      "id": "incoming_sources",
+      "status": "pass",
+      "owner": "linker",
+      "where": "page",
+      "detail": "All 6 incoming link sources and sentences are findable.",
+      "fix": ""
+    },
+    {
+      "id": "to_check_listed",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "to-check.json lists 9 claims.",
+      "fix": ""
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "intro paragraph 1",
+      "detail": "Opening line is filler and promises a seamless, game-changer service the facts file does not support; it delays the intent answer.",
+      "fix": "Delete it so the page opens with the Cadencewell/Tamsin Rowe sentence."
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "cost section paragraph 1",
+      "detail": "Claims most people pay 99 pounds, which contradicts the 85 pound standard price and is not in the facts file.",
+      "fix": "Lead with: a standard piano tuning costs 85 pounds."
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "cost section paragraph 1",
+      "detail": "Says same-day visits are usually available, even at weekends. This contradicts the no same-day appointments rule and Sunday closed hours in the booking section.",
+      "fix": "Remove the claim; state there are no same-day appointments."
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "meta description",
+      "detail": "Meta says about 60 minutes but the body and facts say about 90 minutes, so a searcher sees conflicting duration.",
+      "fix": "Change to about 90 minutes to match brief.json meta_description."
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "first screen",
+      "detail": "Free return visit within 14 days and the not-offered items (no same-day, no digital pianos) appear only lower down; a buyer cannot see the guarantee or limits early.",
+      "fix": "Consider one early line on the 14-day return visit; keep no same-day wording consistent."
+    }
+  ]
+}

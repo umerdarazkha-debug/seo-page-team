@@ -1,0 +1,16 @@
+{
+  "outgoing": [
+    {"anchor": "pitch raise", "target": "/blog/what-is-a-pitch-raise/",
+     "sentence": "If your piano is far below pitch, it needs a pitch raise first, which adds £40."},
+    {"anchor": "pricing page", "target": "/pricing/",
+     "sentence": "Prices for every service are on the pricing page."}
+  ],
+  "incoming": [
+    {"source_page": "/pricing/", "anchor": "piano tuning", "target": "/piano-tuning/",
+     "sentence": "A standard visit includes a full piano tuning.",
+     "new_sentence": "A standard visit includes a full <a href=\"/piano-tuning/\">piano tuning</a>."},
+    {"source_page": "/blog/what-is-a-pitch-raise/", "anchor": "piano tuning", "target": "/piano-tuning/",
+     "sentence": "It is often followed by a piano tuning.",
+     "new_sentence": "It is often followed by a <a href=\"/piano-tuning/\">piano tuning</a>."}
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "pass": true,
+  "round": 2,
+  "summary": {
+    "fail": 0,
+    "warn": 3,
+    "pass": 19
+  },
+  "checks": [
+    {
+      "id": "title_length",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Title is 51 characters.",
+      "fix": ""
+    },
+    {
+      "id": "meta_length",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Meta description is 150 characters.",
+      "fix": ""
+    },
+    {
+      "id": "one_h1",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Exactly one h1.",
+      "fix": ""
+    },
+    {
+      "id": "primary_query_placement",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Primary query 'piano tuning' is in the title, h1 and meta description.",
+      "fix": ""
+    },
+    {
+      "id": "brief_headings",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 9 brief headings are in the draft.",
+      "fix": ""
+    },
+    {
+      "id": "query_in_heading",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Every section heading covers its target query (9 checked).",
+      "fix": ""
+    },
+    {
+      "id": "answer_first",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "Every h2 and FAQ h3 opens with a paragraph that answers it (12 checked).",
+      "fix": ""
+    },
+    {
+      "id": "orphan_opener",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "No section opens with a pointing word (12 checked).",
+      "fix": ""
+    },
+    {
+      "id": "entity_coverage",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 26 planned entities are covered.",
+      "fix": ""
+    },
+    {
+      "id": "banned_phrases",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "No banned phrases or em dashes.",
+      "fix": ""
+    },
+    {
+      "id": "facts_lock",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 44 number claims match the facts file.",
+      "fix": ""
+    },
+    {
+      "id": "img_alt",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "All 0 images have alt text.",
+      "fix": ""
+    },
+    {
+      "id": "schema_parses",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "schema.json parses, 23 nodes found.",
+      "fix": ""
+    },
+    {
+      "id": "schema_required",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "Required properties are present on all 23 nodes.",
+      "fix": ""
+    },
+    {
+      "id": "schema_matches_visible",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "All 20 schema values a reader could see are on the page.",
+      "fix": ""
+    },
+    {
+      "id": "faq_matches",
+      "status": "pass",
+      "owner": "schema",
+      "where": "page",
+      "detail": "FAQPage matches the page (3 questions).",
+      "fix": ""
+    },
+    {
+      "id": "internal_links",
+      "status": "pass",
+      "owner": "linker",
+      "where": "page",
+      "detail": "9 internal links and 5 planned outgoing links resolve.",
+      "fix": ""
+    },
+    {
+      "id": "incoming_sources",
+      "status": "pass",
+      "owner": "linker",
+      "where": "page",
+      "detail": "All 6 incoming link sources and sentences are findable.",
+      "fix": ""
+    },
+    {
+      "id": "to_check_listed",
+      "status": "pass",
+      "owner": "writer",
+      "where": "page",
+      "detail": "to-check.json lists 9 claims.",
+      "fix": ""
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "intro (first screen)",
+      "detail": "First screen gives price and contact but not the area served, the 90-minute duration or the free 14-day return visit; area first appears in the near-me section far down the page.",
+      "fix": "Add one intro sentence naming Marlow Fen and towns within 20 miles, using only facts-file figures."
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "How much does piano tuning cost?",
+      "detail": "Grand piano price (GBP 105) appears only in the last FAQ, so a buyer with a grand scanning the price section and table will not see it.",
+      "fix": "Brief assigns it to the FAQ, so optional: add a grand row to the price table if the brief allows."
+    },
+    {
+      "id": "buyer_read",
+      "status": "warn",
+      "owner": "writer",
+      "where": "How to book a piano tuning",
+      "detail": "Not-offered items (no same-day appointments, no digital pianos, organs or harpsichords) are stated honestly but sit near the end of the page.",
+      "fix": "Consider placing the no-same-day line next to the first booking call to action."
+    }
+  ]
+}

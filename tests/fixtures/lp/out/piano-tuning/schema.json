@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Piano Tuning in Marlow Fen",
+      "provider": {"@type": "LocalBusiness", "name": "Cadencewell Piano Care"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you tune digital pianos?",
+          "acceptedAnswer": {"@type": "Answer", "text": "We tune digital hybrid pianos that have real strings."}
+        }
+      ]
+    }
+  ]
+}

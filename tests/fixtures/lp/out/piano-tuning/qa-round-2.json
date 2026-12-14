@@ -1,0 +1,11 @@
+{
+  "pass": true,
+  "round": 2,
+  "summary": {"fail": 0, "warn": 1, "pass": 3},
+  "checks": [
+    {"id": "title_length", "status": "pass", "owner": "writer", "where": "title", "detail": "Title is 52 characters.", "fix": ""},
+    {"id": "answer_first", "status": "pass", "owner": "writer", "where": "h2: How much does piano tuning cost?", "detail": "Starts with the price.", "fix": ""},
+    {"id": "schema_visible", "status": "pass", "owner": "schema", "where": "FAQPage", "detail": "All schema text is visible.", "fix": ""},
+    {"id": "internal_links", "status": "warn", "owner": "linker", "where": "body", "detail": "Only 2 internal links.", "fix": "Add one more if natural."}
+  ]
+}

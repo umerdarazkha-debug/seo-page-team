@@ -1,0 +1,8 @@
+{
+  "name": "seo-page-team",
+  "version": "0.1.0",
+  "description": "A team of Claude subagents that researches, writes, marks up, links and checks one SEO page at a time. A stdlib QA gate sends failing drafts back, and every price or number must come from your brand facts file.",
+  "author": { "name": "seo-page-team contributors" },
+  "license": "MIT",
+  "keywords": ["seo", "aeo", "answer-engine-optimization", "schema", "internal-linking", "content", "subagents"]
+}
